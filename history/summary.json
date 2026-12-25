@@ -11,8 +11,8 @@
     "uptimeMonth": "46.68%",
     "uptimeYear": "95.55%",
     "time": 531,
-    "timeDay": 673,
-    "timeWeek": 710,
+    "timeDay": 566,
+    "timeWeek": 683,
     "timeMonth": 413,
     "timeYear": 522,
     "dailyMinutesDown": {
@@ -42,16 +42,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/overleaf.adf-elearning.org.ico",
     "slug": "overleaf",
     "status": "up",
-    "uptime": "16.83%",
+    "uptime": "16.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "9.46%",
-    "time": 417,
-    "timeDay": 914,
-    "timeWeek": 837,
-    "timeMonth": 954,
-    "timeYear": 400,
+    "uptimeYear": "9.73%",
+    "time": 418,
+    "timeDay": 767,
+    "timeWeek": 850,
+    "timeMonth": 938,
+    "timeYear": 401,
     "dailyMinutesDown": {
       "2026-11-19": 1021,
       "2026-11-18": 1440,
@@ -381,8 +381,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -391,18 +390,19 @@
     "icon": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg",
     "slug": "code",
     "status": "down",
-    "uptime": "41.83%",
+    "uptime": "41.79%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 392,
-    "timeDay": 61,
-    "timeWeek": 50,
+    "time": 391,
+    "timeDay": 59,
+    "timeWeek": 48,
     "timeMonth": 54,
-    "timeYear": 287,
+    "timeYear": 286,
     "dailyMinutesDown": {
-      "2026-12-24": 326,
+      "2026-12-25": 310,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -765,8 +765,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -775,18 +774,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pdf.adf-elearning.org.ico",
     "slug": "pdf",
     "status": "down",
-    "uptime": "25.47%",
+    "uptime": "25.44%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 349,
-    "timeDay": 46,
-    "timeWeek": 48,
+    "time": 348,
+    "timeDay": 49,
+    "timeWeek": 46,
     "timeMonth": 55,
-    "timeYear": 280,
+    "timeYear": 279,
     "dailyMinutesDown": {
-      "2026-12-24": 326,
+      "2026-12-25": 310,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1149,8 +1149,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1164,13 +1163,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 1124,
-    "timeDay": 1083,
-    "timeWeek": 1112,
-    "timeMonth": 1381,
+    "time": 1125,
+    "timeDay": 1000,
+    "timeWeek": 1093,
+    "timeMonth": 1393,
     "timeYear": 1111,
     "dailyMinutesDown": {
-      "2025-12-25": 25,
       "2026-02-04": 43,
       "2026-04-23": 88
     }
@@ -1187,9 +1185,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 6,
-    "timeDay": 15,
-    "timeWeek": 9,
-    "timeMonth": 8,
+    "timeDay": 8,
+    "timeWeek": 8,
+    "timeMonth": 9,
     "timeYear": 6,
     "dailyMinutesDown": {}
   }
